@@ -8,9 +8,9 @@
 
 *Building secure, impactful solutions — one system at a time.*
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-krushna081.online-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://krushna081.online/)
-[![Email](https://img.shields.io/badge/Email-contact%40krushna081.online-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@krushna081.online)
-[![Status](https://img.shields.io/badge/Status-Available%20for%20Work-brightgreen?style=for-the-badge)](https://krushna081.online/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-krushna081.tech-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://krushna081.tech/)
+[![Email](https://img.shields.io/badge/Email-contact%40krushna081.tech-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@krushna081.tech)
+[![Status](https://img.shields.io/badge/Status-Available%20for%20Work-brightgreen?style=for-the-badge)](https://krushna081.tech/)
 
 </div>
 
@@ -27,7 +27,7 @@ I bridge the gap between emerging security threats and scalable software solutio
 - 🔭 **Currently building:** Secure applications & security automation tools
 - 🔬 **Currently researching:** Dark Web security analysis
 - 💬 **Ask me about:** Network Security, Cryptography, Vulnerability Assessment, Ethical Hacking
-- 📄 **Resume / Full Portfolio:** [krushna081.online](https://krushna081.online/)
+- 📄 **Resume / Full Portfolio:** [krushna081.tech](https://krushna081.tech/)
 
 ### 📊 Quick Stats
 | Projects Built | Dev Experience | PRs & Contributions | Research |
@@ -60,7 +60,7 @@ My personal projects, experiments, and open-source contributions live on **this*
 
 ## 🚀 Featured Projects
 
-### 🔐 [End-to-End Encrypted Secure Messaging Platform](https://krushna081.online/)
+### 🔐 [End-to-End Encrypted Secure Messaging Platform](https://krushna081.tech/)
 **Problem:** Traditional messaging systems expose sensitive communication data to servers and third-party interception risks.
 **Solution:** A secure real-time messaging platform with true end-to-end encryption, client-side cryptographic operations, and a zero-knowledge architecture.
 **Tech:** `AES-256-GCM` `Web Crypto API` `JWT` `Socket.io` `MongoDB`
@@ -95,7 +95,7 @@ Real-time chat app built to learn modern full-stack development and production d
 **Tech:** `React.js` `Tailwind CSS`
 **Impact:** Boosted user engagement while showcasing core web development skills.
 
-> 🔍 More projects, live demos, and source code: **[krushna081.online](https://krushna081.online/)**
+> 🔍 More projects, live demos, and source code: **[krushna081.tech](https://krushna081.tech/)**
 
 ---
 
@@ -161,8 +161,8 @@ Real-time chat app built to learn modern full-stack development and production d
 I'm open to:
 `🧑‍💻 Freelance web & security projects` · `🎓 Internships` · `🌐 Open source contributions` · `🏆 Hackathons`
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-krushna081.online-000000?style=flat-square&logo=vercel&logoColor=white)](https://krushna081.online/)
-[![Email](https://img.shields.io/badge/Email-contact%40krushna081.online-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:contact@krushna081.online)
+[![Portfolio](https://img.shields.io/badge/Portfolio-krushna081.tech-000000?style=flat-square&logo=vercel&logoColor=white)](https://krushna081.tech/)
+[![Email](https://img.shields.io/badge/Email-contact%40krushna081.tech-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:contact@krushna081.tech)
 [![GitHub](https://img.shields.io/badge/GitHub-@krushna081-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/krushna081)
 [![Client & Freelance Work](https://img.shields.io/badge/Client%20%26%20Freelance%20Work-welcome--your--future-6e5494?style=flat-square&logo=github&logoColor=white)](https://github.com/welcome-your-future)
 
